@@ -2,7 +2,7 @@ This page is dedicated to our group's research for this project.
 
 ## Platform
 
-As our project is based on a platform with a somewhat general task, we decided to research about pre-existing platforms that already do this.
+As our project is an analytical platform with a somewhat general task, we decided to research about pre-existing platforms that already do the kind of work our own platform will do, as there might be many and they might provide us with valuable information on how to proceed.
 
 ## Survey
 
