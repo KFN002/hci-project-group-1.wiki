@@ -1,6 +1,6 @@
 ← Back to [Research](Research)
 
-# Decision 
+
 
 Important research week outcomes – alternatives we considered – new decisions at bottom.
 
