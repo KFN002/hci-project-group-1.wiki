@@ -1,6 +1,6 @@
 ← Back to [Research](Research)
 
-# References
+
 
 
 - Amershi, S. et al. (2019) 'Guidelines for human-AI interaction', *Proc. CHI '19*, pp. 1–13. doi:10.1145/3290605.3300233
