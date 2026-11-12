@@ -16,8 +16,8 @@ In this section, we will discuss further about how we designed the survey, the g
 
 ### Responses
 
-responses will go here once we collect them
+responses will be added here 
 
 ## Plan
 
-With the data we got from the [survey](#survey), we plan on doing the following:
+With the data we got from the [survey](#survey)
